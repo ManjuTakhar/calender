@@ -9,8 +9,6 @@ from ..database import Base, engine, get_db
 router = APIRouter()
 
 
-# NOTE: This eager metadata create is fine for a toy app but shouldn't be used in
-# a real system; proper Alembic migrations are preferable.
 Base.metadata.create_all(bind=engine)
 
 
